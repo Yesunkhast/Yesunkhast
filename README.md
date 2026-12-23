@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on nice and thoughtful people.
 - 📫 How to reach me? It's okey dm me to '9khast'.
 - 😄 Pronouns: a man can be destroyed but not defeated.
-- ⚡ Fun fact: i don't know what i'm doing.
+- ⚡ Fun fact: i'm little bit nervous.
 
 <!---
 Yesunkhast/Yesunkhast is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
